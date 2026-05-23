@@ -1,0 +1,24 @@
+{
+  "name": "gare-centrale",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Data OS + agents IA pour le pilotage d''infrastructure ferroviaire",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "seed": "tsx src/scripts/seed.ts",
+    "simulate": "tsx src/scripts/simulate.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
